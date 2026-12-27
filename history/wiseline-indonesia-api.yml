@@ -1,7 +1,7 @@
 url: $WISELINE_API_V1
 status: down
-code: 521
-responseTime: 297
-lastUpdated: 2026-12-26T02:46:23.971Z
+code: 404
+responseTime: 802
+lastUpdated: 2026-12-27T02:16:45.375Z
 startTime: 2025-08-26T08:35:02.357Z
 generator: Upptime <https://github.com/upptime/upptime>
